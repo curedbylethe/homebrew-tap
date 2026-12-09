@@ -14,6 +14,7 @@ class AgentKit < Formula
 
   depends_on "go" => :build
 
+  # Bottles are published by brew pr-pull after tap CI builds them.
   def install
     system "go", "build", *std_go_args(ldflags: "-s -w"), "./cmd/agent-kit"
   end
