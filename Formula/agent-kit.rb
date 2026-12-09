@@ -12,6 +12,13 @@ class AgentKit < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/agent-kit-0.3.1"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "13446424c4ffe5712461aff8625a4e179aee3aa4756ac8c1a9e86c2d044a08f7"
+    sha256 cellar: :any,                 x86_64_linux: "fa6db948f9615193800ea77869c42d039cb30716b7f74c28b60780e4190e5d9c"
+  end
+
   depends_on "go" => :build
 
   # Bottles are published by brew pr-pull after tap CI builds them.
