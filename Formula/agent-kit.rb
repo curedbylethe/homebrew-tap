@@ -12,9 +12,9 @@ class AgentKit < Formula
   end
 
   bottle do
-    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/agent-kit-0.4.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "245ac123b676f32ce58e4e6ed6728109c37f9073fa69be070794d5aaea71d6e3"
-    sha256 cellar: :any,                 x86_64_linux: "7cbd79e7095646968dc934fa66e564fdd2bfa46d37cd167408e9cdc7067ea3cf"
+    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/agent-kit-0.4.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "5c24bada496783f093aad3cb646ab9183ae3753f4db81ba41dcbbc641bf5f8fc"
+    sha256 cellar: :any,                 x86_64_linux: "1eee600d3087bfddd472ac68c3d672adc8fdf26f5b1a85435ff84b21d30d015d"
   end
 
   depends_on "go" => :build
