@@ -1,9 +1,9 @@
 class AgentKit < Formula
   desc "Install shared skills and rules for Claude Code, Codex, and OpenCode"
   homepage "https://github.com/curedbylethe/agent-kit"
-  url "https://github.com/curedbylethe/agent-kit/archive/51e050b25d56f3b7435fe3b3e3978fd6a946042a.tar.gz"
-  version "0.3.1"
-  sha256 "f80e7ac687ebad469b1489e38a654de74ddd87698cf188d410321769eba56b36"
+  url "https://github.com/curedbylethe/agent-kit/archive/refs/tags/v0.4.0.tar.gz"
+  version "0.4.0"
+  sha256 "f7b58f892623e51967a26a2f83630bf28218eff8aa7acedd62ad303115b86559"
   license "Apache-2.0"
   head "https://github.com/curedbylethe/agent-kit.git", branch: "main"
 
