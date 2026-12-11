@@ -11,6 +11,12 @@ class Engentic < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/engentic-0.5.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a6c76db46bc46cd2286048ecebd7cc05a818bc40e41cd1618037a4c92e0d7a6f"
+    sha256 cellar: :any,                 x86_64_linux: "7770547071ac5e23eb7e0fed0a495b57ae9d419805aebd3202cc4612e2dcfee8"
+  end
+
   depends_on "go" => :build
 
   # Bottles are published by brew pr-pull after tap CI builds them.
