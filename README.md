@@ -1,11 +1,23 @@
-# Homebrew tap for engentic
+# Homebrew tap
 
-This tap provides the `engentic` formula for [Homebrew](https://brew.sh).
+## Poros
+
+[Poros](https://github.com/curedbylethe/poros) stages local files in a macOS drag shelf. Homebrew compiles it locally with Swift 5.9 or later and signs it ad hoc.
+
+```sh
+brew tap curedbylethe/tap
+brew install curedbylethe/tap/poros
+```
+
+If Homebrew asks you to trust the formula, run `brew trust --formula curedbylethe/tap/poros`. Quit Poros before upgrading or uninstalling.
+
+## Engentic
+
 `engentic` installs shared skills and rules for Claude Code, Codex, and
 OpenCode. It is developed in the
 [upstream `curedbylethe/Engentic` repository](https://github.com/curedbylethe/Engentic).
 
-## Install
+### Install
 
 ```sh
 brew install curedbylethe/tap/engentic
@@ -20,7 +32,7 @@ managed rules and skills, and `engentic doctor` checks the installation.
 To add the tap explicitly, run `brew tap curedbylethe/tap` and then
 `brew install engentic`.
 
-## Upgrade
+### Upgrade
 
 ```sh
 brew upgrade engentic
@@ -28,7 +40,7 @@ engentic install --apply
 engentic doctor
 ```
 
-## Uninstall
+### Uninstall
 
 ```sh
 engentic uninstall
@@ -39,14 +51,14 @@ brew uninstall engentic
 `brew uninstall engentic` removes the formula. To remove the tap as well,
 run `brew untap curedbylethe/tap`.
 
-## Supported platforms
+### Supported platforms
 
 Bottles are published for macOS on Apple silicon and Linux on x86-64.
 Intel macOS is unsupported by Homebrew and gets no bottle. On other
 platforms the formula builds `engentic` from the release source tarball
 and needs the Go toolchain to build.
 
-## Documentation
+### Documentation
 
 - [Upstream repository](https://github.com/curedbylethe/Engentic)
 - [Getting started](https://github.com/curedbylethe/Engentic/blob/main/docs/GETTING-STARTED.md)
