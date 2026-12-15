@@ -9,7 +9,7 @@ brew tap curedbylethe/tap
 brew install curedbylethe/tap/poros
 ```
 
-If Homebrew asks you to trust the formula, run `brew trust --formula curedbylethe/tap/poros`. Quit Poros before upgrading or uninstalling.
+If Homebrew asks you to trust the formula, run `brew trust --formula curedbylethe/tap/poros`. Poros quits when Homebrew removes its running executable. Quit v1.0.0 from its menu before upgrading if it is running.
 
 ## Engentic
 
