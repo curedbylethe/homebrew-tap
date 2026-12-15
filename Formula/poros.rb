@@ -2,8 +2,8 @@ class Poros < Formula
   desc "Stage local files from the terminal into a macOS drag shelf"
   homepage "https://github.com/curedbylethe/poros"
   url "https://github.com/curedbylethe/poros.git",
-      tag:      "v1.0.0",
-      revision: "9ad7ca4ac20376f39204646194af0e5846b109a3"
+      tag:      "v1.0.1",
+      revision: "b5e952de16143dde14b78ccee8fac17775fc8cc3"
   license "MIT"
 
   depends_on macos: :ventura
@@ -19,7 +19,8 @@ class Poros < Formula
   def caveats
     <<~EOS
       Other processes running as your user can access or change the shelf.
-      Quit Poros before upgrading or uninstalling. Quitting clears the shelf.
+      Poros quits when Homebrew removes its running executable.
+      Quitting clears the shelf.
     EOS
   end
 
