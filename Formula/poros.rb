@@ -18,9 +18,7 @@ class Poros < Formula
 
   def caveats
     <<~EOS
-      Poros is a local-use prototype. Use disposable files in a trusted account.
       Other processes running as your user can access or change the shelf.
-      Native drag receipt with Full Disk Access off is pending manual verification.
       Quit Poros before upgrading or uninstalling. Quitting clears the shelf.
     EOS
   end
