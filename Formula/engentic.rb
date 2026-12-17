@@ -1,8 +1,8 @@
 class Engentic < Formula
   desc "Install shared skills and rules for Claude Code, Codex, and OpenCode"
   homepage "https://github.com/curedbylethe/Engentic"
-  url "https://github.com/curedbylethe/Engentic/archive/refs/tags/v0.5.2.tar.gz"
-  sha256 "ccfd5b9d3cb6a8edb2df5ea889e383d09bfd4d0e052d4160269f717388bdf14d"
+  url "https://github.com/curedbylethe/Engentic/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "d38d96680f70c06f75d0c0e7ba0e2be268f160048d781241fcabbd7714bab30a"
   license "Apache-2.0"
   head "https://github.com/curedbylethe/Engentic.git", branch: "main"
 
