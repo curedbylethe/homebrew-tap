@@ -2,8 +2,8 @@ class Poros < Formula
   desc "Stage local files from the terminal into a macOS drag shelf"
   homepage "https://github.com/curedbylethe/poros"
   url "https://github.com/curedbylethe/poros.git",
-      tag:      "v1.0.1",
-      revision: "b5e952de16143dde14b78ccee8fac17775fc8cc3"
+      tag:      "v1.0.2",
+      revision: "c207fd5bf6905ef96138673ae062ae2a62e045ca"
   license "MIT"
 
   depends_on macos: :ventura
