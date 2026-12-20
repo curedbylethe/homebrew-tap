@@ -2,7 +2,7 @@ class Hypomnema < Formula
   desc "Archive GitHub issues and pull request discussions in Git"
   homepage "https://github.com/curedbylethe/hypomnema"
   url "https://github.com/curedbylethe/hypomnema/archive/refs/tags/v0.1.0.tar.gz"
-  # Add the SHA-256 of the published source archive before merging.
+  sha256 "3260c1d21b3ec91c2f82bf8a0d0e274d88a032124caabfc2606b7310352aae7d"
   license "Apache-2.0"
 
   depends_on "go" => :build
