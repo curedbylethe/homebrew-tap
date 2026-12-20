@@ -5,6 +5,12 @@ class Hypomnema < Formula
   sha256 "3f27b0b151385630e8c865239676224ad69ee1350ec17f575d82b6e41da030cb"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/hypomnema-0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "83b97b5c201e8ba938d25b60c80d7baec3d39736762758d41c58bde320d30f78"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "bf90f3b6396841a9b61c7fb8830282fd30d159e2c7c85200d67008292225e681"
+  end
+
   depends_on "go" => :build
 
   def install
