@@ -6,7 +6,6 @@ class Hypomnema < Formula
   license "Apache-2.0"
 
   depends_on "go" => :build
-  depends_on "git"
 
   def install
     ENV["CGO_ENABLED"] = "0"
@@ -17,5 +16,7 @@ class Hypomnema < Formula
 
   test do
     assert_match "hypomnema git-forge v#{version} (format v1)", shell_output("#{bin}/git-forge --version")
+    system "git", "init", "--quiet"
+    assert_match "uninitialized", shell_output("#{bin}/git-forge status")
   end
 end
