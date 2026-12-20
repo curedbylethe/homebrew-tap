@@ -1,5 +1,16 @@
 # Homebrew tap
 
+## Hypomnema
+
+[Hypomnema](https://github.com/curedbylethe/hypomnema) archives GitHub issues, pull request discussions, and reviews in a Git branch you can read offline.
+
+```sh
+brew install curedbylethe/tap/hypomnema
+git forge --version
+```
+
+The version line starts with `hypomnema git-forge`. See the [Hypomnema user guide](https://github.com/curedbylethe/hypomnema/blob/main/docs/user-guide.md) for setup and first use.
+
 ## Poros
 
 [Poros](https://github.com/curedbylethe/poros) stages local files in a macOS drag shelf. Homebrew compiles it locally with Swift 5.9 or later and signs it ad hoc.
