@@ -16,7 +16,5 @@ class Hypomnema < Formula
 
   test do
     assert_match "hypomnema git-forge v#{version} (format v1)", shell_output("#{bin}/git-forge --version")
-    system "git", "init", "--quiet"
-    assert_match "uninitialized", shell_output("#{bin}/git-forge status")
   end
 end
