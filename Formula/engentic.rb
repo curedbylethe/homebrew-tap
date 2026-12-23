@@ -12,9 +12,9 @@ class Engentic < Formula
   end
 
   bottle do
-    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/engentic-0.7.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "46a1cb06a162046a48dfd30b608b1d6de1dff8cd0786ebe90af7dcc8db0fc044"
-    sha256 cellar: :any,                 x86_64_linux: "2d511cd75466c1bcac23e00c5ad9df00d7040320a645ea61eb1f55200b34908d"
+    root_url "https://github.com/curedbylethe/homebrew-tap/releases/download/engentic-0.7.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "0cf37d31b0988a441bdcd044bcd5581e08cef15e956171deb47881b621c66362"
+    sha256 cellar: :any,                 x86_64_linux: "1970b62f5b44299db465ad3bb66adc0d6aee127af82ddf30381df6e6c8025fb3"
   end
 
   depends_on "go" => :build
