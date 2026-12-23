@@ -6,7 +6,6 @@ class Poros < Formula
       revision: "d60ab71f83e2048c2efe138a37cfe1d61017dae1"
   license "MIT"
 
-
   depends_on macos: :ventura
 
   def install
