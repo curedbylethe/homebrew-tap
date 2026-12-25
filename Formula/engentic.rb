@@ -11,7 +11,6 @@ class Engentic < Formula
     strategy :github_latest
   end
 
-
   depends_on "go" => :build
 
   # Bottles are published by brew pr-pull after tap CI builds them.
