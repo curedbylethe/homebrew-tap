@@ -1,5 +1,14 @@
 # Homebrew tap
 
+## Koryphos
+
+[Koryphos](https://github.com/curedbylethe/koryphos) supervises local coding agents in cmux Nightly on macOS. Version 0.0.0 identifies the initial source snapshot. Wait for the v0.1.0 formula update for the first official release.
+
+```sh
+brew install curedbylethe/tap/koryphos
+koryphos version
+```
+
 ## Hypomnema
 
 [Hypomnema](https://github.com/curedbylethe/hypomnema) archives GitHub issues, pull request discussions, and reviews in a Git branch you can read offline.
