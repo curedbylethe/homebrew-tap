@@ -1,9 +1,9 @@
 class Koryphos < Formula
   desc "Supervise local coding agents in cmux terminals"
   homepage "https://github.com/curedbylethe/koryphos"
-  url "https://github.com/curedbylethe/koryphos/archive/2ea58dd2845257e50619c8f98ff9ff1d0267206d.tar.gz"
+  url "https://github.com/curedbylethe/koryphos/archive/6c5d2c1f6b2dbbb879f30c55abc4d6507de3ac8b.tar.gz"
   version "0.0.0"
-  sha256 "e09424c36d44cbdeb89cc7775be9eb0776753d64e0a8e6ba0c622a1431c45237"
+  sha256 "974baf84da1c48a36e3274c08ccc93417e880edcbd80e5961ff32e0179c4fb56"
   license "Apache-2.0"
 
   depends_on "go" => :build
@@ -11,11 +11,11 @@ class Koryphos < Formula
 
   def install
     ENV["CGO_ENABLED"] = "0"
-    system "go", "build", *std_go_args(ldflags: "-s -w -X main.version=#{version}"), "./cmd/koryphos"
+    system "go", "build", *std_go_args(ldflags: "-X main.version=#{version}"), "./cmd/koryphos"
   end
 
   test do
-    assert_equal %({"version":"#{version}"}), shell_output("#{bin}/koryphos version").strip
+    assert_equal %Q({"version":"#{version}"}), shell_output("#{bin}/koryphos version").strip
     system bin/"koryphos", "skill", "install", testpath/"skill"
     assert_path_exists testpath/"skill/SKILL.md"
   end
