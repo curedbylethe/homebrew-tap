@@ -1,8 +1,8 @@
 class Koryphos < Formula
   desc "Supervise local coding agents in cmux terminals"
   homepage "https://github.com/curedbylethe/koryphos"
-  url "https://github.com/curedbylethe/koryphos/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "ffb9fc0f0582051315b28fe0fb285512c1e5891cf6e3305ccdee6922d4f29626"
+  url "https://github.com/curedbylethe/koryphos/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "c8808776b75579aae289d8b61369f777de2bfad0de3b3586ef977fed1d28b753"
   license "Apache-2.0"
 
   depends_on "go" => :build
